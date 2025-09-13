@@ -1,0 +1,29 @@
+/* Hanya tambahkan style custom jika benar-benar perlu, selebihnya gunakan Tailwind! */
+
+/* Contoh: Logo bulat jika ingin tetap pakai */
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: url("../assets/lt3.png") no-repeat center center/cover;
+  border: 2px solid #ffcc5c;
+  margin-bottom: 8px;
+}
+
+/* Jika ingin style khusus untuk welcome-user */
+#welcome-user {
+  color: #ffcc5c;
+  font-weight: bold;
+}
+
+/* Responsive helper jika ingin custom tambahan */
+@media (max-width: 480px) {
+  .main-header nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .main-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
